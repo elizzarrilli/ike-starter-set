@@ -323,8 +323,9 @@ class FoundationFidelityIT {
      * (2026-10-29): one Device Labeler (CEPHEID), one Analyte and three Targets = 5. XpertXpress respiratory
      * panel change set (2026-11-12): four Analytes, seven Targets and three example UCUM units = 14. VITROS
      * CREA change set (2026-11-17): one Device Labeler (Ortho-Clinical Diagnostics), one Analyte and one Target = 3.
+     * Alinity ALT change set (2026-12-03): one Analyte, one Target and one example UCUM unit = 3.
      */
-    private static final long DEX_CONCEPTS = 21 + 37 + 5 + 14 + 3;
+    private static final long DEX_CONCEPTS = 21 + 37 + 5 + 14 + 3 + 3;
     /**
      * Patterns the DeX starter data adds: v1's DeX membership pattern and its eight record patterns
      * (9), and v2's eight DeX patterns (8), two of which share a name with a v1 pattern.

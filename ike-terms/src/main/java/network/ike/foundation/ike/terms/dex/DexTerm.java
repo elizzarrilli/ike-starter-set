@@ -462,8 +462,20 @@ public final class DexTerm {
     public static final EntityProxy.Concept CREATININE_TARGET =
             EntityProxy.Concept.make("Creatinine target", PublicIds.of(UUID.fromString("bbe7285b-bfad-43fc-9315-0659c6c28905")));
 
+    /** {@code Alanine aminotransferase (Analyte)} — a DeX concept added by the Alinity ALT change set. */
+    public static final EntityProxy.Concept ALANINE_AMINOTRANSFERASE_ANALYTE =
+            EntityProxy.Concept.make("Alanine aminotransferase (Analyte)", PublicIds.of(UUID.fromString("c7a2d95f-4061-4a30-9774-c2db1e05115f")));
+
+    /** {@code Alanine aminotransferase target} — a DeX concept added by the Alinity ALT change set. */
+    public static final EntityProxy.Concept ALANINE_AMINOTRANSFERASE_TARGET =
+            EntityProxy.Concept.make("Alanine aminotransferase target", PublicIds.of(UUID.fromString("c65756ad-263f-4dbf-8f97-90842575609e")));
+
+    /** {@code Microkatals per liter} — a DeX concept added by the Alinity ALT change set. */
+    public static final EntityProxy.Concept MICROKATALS_PER_LITER =
+            EntityProxy.Concept.make("Microkatals per liter", PublicIds.of(UUID.fromString("c459b710-231c-487c-bf9d-6aba127a235c")));
+
     /**
-     * The concepts this set declares, the DeX concepts of v1 and v2 and of the XpertXpress and VITROS CREA change sets, as opposed to the established
+     * The concepts this set declares, the DeX concepts of v1 and v2 and of the XpertXpress, VITROS CREA and Alinity ALT change sets, as opposed to the established
      * components it only cites. The fidelity test uses it to exempt them from the meaning-and-purpose
      * definition rule until their definitions are authored.
      *
@@ -550,7 +562,10 @@ public final class DexTerm {
                 FFU_PER_MILLILITER,
                 ORTHO_CLINICAL_DIAGNOSTICS_INC,
                 CREATININE_ANALYTE,
-                CREATININE_TARGET);
+                CREATININE_TARGET,
+                ALANINE_AMINOTRANSFERASE_ANALYTE,
+                ALANINE_AMINOTRANSFERASE_TARGET,
+                MICROKATALS_PER_LITER);
     }
 
     /**

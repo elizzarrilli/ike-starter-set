@@ -159,6 +159,11 @@ public final class DexSet {
         CreatinineAnalyte.compose(set); // Creatinine (Analyte)
         CreatinineTarget.compose(set); // Creatinine target
 
+        // Alinity ALT change set (2026-12-03): analyte, target and example UCUM unit, parents-first.
+        AlanineAminotransferaseAnalyte.compose(set); // Alanine aminotransferase (Analyte)
+        AlanineAminotransferaseTarget.compose(set); // Alanine aminotransferase target
+        MicrokatalsPerLiter.compose(set); // Microkatals per liter
+
         DevicePerformancePattern.compose(set); // Device Performance Pattern
         LimitMetricsPattern.compose(set); // Limit Metrics Pattern
         MeasuringRangePattern.compose(set); // Measuring Range Pattern
