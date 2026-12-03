@@ -136,6 +136,11 @@ public final class IkeSource implements KnowledgeSetSource {
         // (IKE-Network/ike-issues#1300). Affirmation keeps the identity the git-provenance family
         // gave it.
         AnnotationModelSet.compose(Ike.SET);
+        // DataKindSet declares the module parents that decide a pattern's kind, knowledge, shared or
+        // local (IKE-Network/ike-issues#1313, design-2026-11-22-knowledge-shared-local), and the
+        // document modules under them. Local module and File module have declared identities, so
+        // the set composes before every set that refers to them.
+        DataKindSet.compose(Ike.SET);
         // ActionModelSet mints Komet's actions as concepts: the action branch, the Action
         // definition pattern naming each action's input and result patterns and its model
         // instructions, and activate and inactivate as the first (dev-komet-actions).
@@ -181,6 +186,10 @@ public final class IkeSource implements KnowledgeSetSource {
         // elements are its children, so it composes first.
         DocumentStructureSet.compose(Ike.SET);
         AsciiDocModelSet.compose(Ike.SET);
+        // AuthorResponsibilitySet declares the Responsible person pattern, which names the person
+        // responsible for the work of an author (IKE-Network/ike-issues#1399). It is beneath the Git
+        // provenance model AsciiDocModelSet declares, so it composes after that set.
+        AuthorResponsibilitySet.compose(Ike.SET);
         // DocumentVertexSet declares a document as semantic vertices (IKE-Network/ike-issues#1313):
         // the line meanings, the vertex property keys, the vertex data type and the template
         // pattern. Its block meanings are the elements the two sets above declare, so it composes
@@ -190,9 +199,6 @@ public final class IkeSource implements KnowledgeSetSource {
         // sentences, inline elements and the keys they carry. It reuses the vertex property parent
         // and the inline references declared above, so it composes after them.
         DocumentSegmentSet.compose(Ike.SET);
-        // InstanceDataSet declares the module parents that decide a pattern's kind, knowledge,
-        // ephemeral or instance (IKE-Network/ike-issues#1313), and the document modules under them.
-        InstanceDataSet.compose(Ike.SET);
         // AnfStatementSet declares an ANF statement as one tree in an ANF statement pattern
         // (IKE-Network/ike-issues#1312); its circumstance vertices reuse the circumstance
         // kinds ElmNodeKindSet declares, so it composes after that set.
@@ -212,6 +218,17 @@ public final class IkeSource implements KnowledgeSetSource {
         // and formula reuse DecisionTreeSet's derivation keys and its Derivation kind parent,
         // so it composes after that set.
         CalculatorSet.compose(Ike.SET);
+        // RuleModelSet declares the names every rule needs (dev-rules-as-knowledge,
+        // IKE-Network/ike-issues#1391 and #1390): Rule model, Komet rule and Komet rule set, and
+        // the Rule source pattern of the text of one rule set, with its meaning, its purpose and
+        // its three fields.
+        RuleModelSet.compose(Ike.SET);
+        // GuidedWorkflowModelSet declares the guided workflow as concepts (dev-guided-workflow,
+        // IKE-Network/ike-issues#1390): a workflow, the kinds of step by who performs them, the
+        // two definition patterns, the intake of a 510(k) from its eSTAR export with its nine
+        // steps, and its two rule sets with their seven rules. Its rule sets and rules are kinds
+        // of the two parents RuleModelSet declares, so it composes after that set.
+        GuidedWorkflowModelSet.compose(Ike.SET);
         KernelBindings.compose(Ike.SET);
         KometBindings.compose(Ike.SET);
         return Ike.SET;
