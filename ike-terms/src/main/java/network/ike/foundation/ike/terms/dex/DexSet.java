@@ -164,6 +164,9 @@ public final class DexSet {
         AlanineAminotransferaseTarget.compose(set); // Alanine aminotransferase target
         MicrokatalsPerLiter.compose(set); // Microkatals per liter
 
+        // Alinity Creatinine change set (2026-11-19): the device labeler, after its parent Company.
+        AbbottIreland.compose(set); // ABBOTT IRELAND
+
         DevicePerformancePattern.compose(set); // Device Performance Pattern
         LimitMetricsPattern.compose(set); // Limit Metrics Pattern
         MeasuringRangePattern.compose(set); // Measuring Range Pattern

@@ -474,8 +474,12 @@ public final class DexTerm {
     public static final EntityProxy.Concept MICROKATALS_PER_LITER =
             EntityProxy.Concept.make("Microkatals per liter", PublicIds.of(UUID.fromString("c459b710-231c-487c-bf9d-6aba127a235c")));
 
+    /** {@code ABBOTT IRELAND} — a DeX concept added by the Alinity Creatinine change set. */
+    public static final EntityProxy.Concept ABBOTT_IRELAND =
+            EntityProxy.Concept.make("ABBOTT IRELAND", PublicIds.of(UUID.fromString("bb2a8964-1f11-4cb8-8f14-bfb282a470b5")));
+
     /**
-     * The concepts this set declares, the DeX concepts of v1 and v2 and of the XpertXpress, VITROS CREA and Alinity ALT change sets, as opposed to the established
+     * The concepts this set declares, the DeX concepts of v1 and v2 and of the XpertXpress, VITROS CREA, Alinity ALT and Alinity Creatinine change sets, as opposed to the established
      * components it only cites. The fidelity test uses it to exempt them from the meaning-and-purpose
      * definition rule until their definitions are authored.
      *
@@ -565,7 +569,8 @@ public final class DexTerm {
                 CREATININE_TARGET,
                 ALANINE_AMINOTRANSFERASE_ANALYTE,
                 ALANINE_AMINOTRANSFERASE_TARGET,
-                MICROKATALS_PER_LITER);
+                MICROKATALS_PER_LITER,
+                ABBOTT_IRELAND);
     }
 
     /**
