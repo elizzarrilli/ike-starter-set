@@ -478,8 +478,16 @@ public final class DexTerm {
     public static final EntityProxy.Concept ABBOTT_IRELAND =
             EntityProxy.Concept.make("ABBOTT IRELAND", PublicIds.of(UUID.fromString("bb2a8964-1f11-4cb8-8f14-bfb282a470b5")));
 
+    /** {@code Aspartate aminotransferase (Analyte)} — a DeX concept added by the Alinity AST change set. */
+    public static final EntityProxy.Concept ASPARTATE_AMINOTRANSFERASE_ANALYTE =
+            EntityProxy.Concept.make("Aspartate aminotransferase (Analyte)", PublicIds.of(UUID.fromString("73310c1b-ce55-4d59-b2f3-ef73a84b8483")));
+
+    /** {@code Aspartate aminotransferase target} — a DeX concept added by the Alinity AST change set. */
+    public static final EntityProxy.Concept ASPARTATE_AMINOTRANSFERASE_TARGET =
+            EntityProxy.Concept.make("Aspartate aminotransferase target", PublicIds.of(UUID.fromString("6b24f4bf-d757-453c-a6ec-d086f61da9ab")));
+
     /**
-     * The concepts this set declares, the DeX concepts of v1 and v2 and of the XpertXpress, VITROS CREA, Alinity ALT and Alinity Creatinine change sets, as opposed to the established
+     * The concepts this set declares, the DeX concepts of v1 and v2 and of the XpertXpress, VITROS CREA, Alinity ALT, Alinity Creatinine and Alinity AST change sets, as opposed to the established
      * components it only cites. The fidelity test uses it to exempt them from the meaning-and-purpose
      * definition rule until their definitions are authored.
      *
@@ -570,7 +578,9 @@ public final class DexTerm {
                 ALANINE_AMINOTRANSFERASE_ANALYTE,
                 ALANINE_AMINOTRANSFERASE_TARGET,
                 MICROKATALS_PER_LITER,
-                ABBOTT_IRELAND);
+                ABBOTT_IRELAND,
+                ASPARTATE_AMINOTRANSFERASE_ANALYTE,
+                ASPARTATE_AMINOTRANSFERASE_TARGET);
     }
 
     /**

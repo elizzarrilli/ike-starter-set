@@ -167,6 +167,10 @@ public final class DexSet {
         // Alinity Creatinine change set (2026-11-19): the device labeler, after its parent Company.
         AbbottIreland.compose(set); // ABBOTT IRELAND
 
+        // Alinity AST change set (2026-12-04): analyte and target, parents-first.
+        AspartateAminotransferaseAnalyte.compose(set); // Aspartate aminotransferase (Analyte)
+        AspartateAminotransferaseTarget.compose(set); // Aspartate aminotransferase target
+
         DevicePerformancePattern.compose(set); // Device Performance Pattern
         LimitMetricsPattern.compose(set); // Limit Metrics Pattern
         MeasuringRangePattern.compose(set); // Measuring Range Pattern

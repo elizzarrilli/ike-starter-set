@@ -325,8 +325,9 @@ class FoundationFidelityIT {
      * CREA change set (2026-11-17): one Device Labeler (Ortho-Clinical Diagnostics), one Analyte and one Target = 3.
      * Alinity ALT change set (2026-12-03): one Analyte, one Target and one example UCUM unit = 3.
      * Alinity Creatinine change set (2026-11-19): one Device Labeler (Abbott Ireland) = 1.
+     * Alinity AST change set (2026-12-04): one Analyte and one Target = 2.
      */
-    private static final long DEX_CONCEPTS = 21 + 37 + 5 + 14 + 3 + 3 + 1;
+    private static final long DEX_CONCEPTS = 21 + 37 + 5 + 14 + 3 + 3 + 1 + 2;
     /**
      * Patterns the DeX starter data adds: v1's DeX membership pattern and its eight record patterns
      * (9), and v2's eight DeX patterns (8), two of which share a name with a v1 pattern.
